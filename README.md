@@ -18,6 +18,8 @@
 
 ### สวัสดีครับ, I'm Pakorn.
 
+[ภากร ชมภูนุช · Pakorn Chompunut — AI & ML Engineering Portfolio ↗](https://pakorn-chompunut.vercel.app/)
+
 An **AI engineer and software builder at National Telecom PLC.**, with a background in enterprise data systems since 2014. I work across **computer vision, real-time voice agents, and full-stack applications** — from preparing the data to making the system usable.
 
 My current deep dive: **teaching AI to recognize vehicles in real CCTV footage**, where a new camera angle can change everything.
