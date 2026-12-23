@@ -20,7 +20,11 @@
 
 [ภากร ชมภูนุช · Pakorn Chompunut — AI & ML Engineering Portfolio ↗](https://pakorn-chompunut.vercel.app/)
 
-An **AI engineer and software builder at National Telecom PLC.**, with a background in enterprise data systems since 2014. I work across **computer vision, real-time voice agents, and full-stack applications** — from preparing the data to making the system usable.
+**Bangkok, Thailand** · [Recruiter profile in English](https://pakorn-chompunut.vercel.app/en/recruiter) · [ข้อมูลสำหรับทีมสรรหา](https://pakorn-chompunut.vercel.app/recruiter)
+
+I'm interested in **AI Engineer**, **Machine Learning Engineer (ML Engineer)** and **Forward Deployed Engineer** roles. I've worked on enterprise data systems since 2014 and currently build AI software at National Telecom PLC.
+
+In [AIM](https://pakorn-chompunut.vercel.app/en/work/aim), I helped build a Thai voice AI prototype so reviewers can replay the call segment behind each finding. In [Vehicle Vision](https://pakorn-chompunut.vercel.app/en/work/vehicle-vision), I train PyTorch models, investigate errors across CCTV cameras and prepare models for the team deploying to NVIDIA Jetson AGX Orin.
 
 My current deep dive: **teaching AI to recognize vehicles in real CCTV footage**, where a new camera angle can change everything.
 
