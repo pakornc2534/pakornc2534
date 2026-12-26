@@ -22,9 +22,9 @@
 
 **Bangkok, Thailand** · [Recruiter profile in English](https://pakorn-chompunut.vercel.app/en/recruiter) · [ข้อมูลสำหรับทีมสรรหา](https://pakorn-chompunut.vercel.app/recruiter)
 
-I'm interested in **AI Engineer**, **Machine Learning Engineer (ML Engineer)** and **Forward Deployed Engineer** roles. I've worked on enterprise data systems since 2014 and currently build AI software at National Telecom PLC.
+I'm interested in **AI Engineer**, **Machine Learning Engineer (ML Engineer)** and **Forward Deployed Engineer** roles. I've worked on enterprise data systems since 2014 and currently build AI software at National Telecom PLC. My work covers **Computer Vision**, **Agentic AI**, and **Voice AI**.
 
-In [AIM](https://pakorn-chompunut.vercel.app/en/work/aim), I helped build a Thai voice AI prototype so reviewers can replay the call segment behind each finding. In [Vehicle Vision](https://pakorn-chompunut.vercel.app/en/work/vehicle-vision), I train PyTorch models, investigate errors across CCTV cameras and prepare models for the team deploying to NVIDIA Jetson AGX Orin.
+In [AIM](https://pakorn-chompunut.vercel.app/en/work/aim), I helped build a Thai **Voice AI** prototype so reviewers can replay the call segment behind each finding. In [Vehicle Vision](https://pakorn-chompunut.vercel.app/en/work/vehicle-vision), I train PyTorch models for vehicle brand and color, investigate errors across CCTV cameras, and prepare models for the team deploying to **NVIDIA Jetson** AGX Orin. The broader system also includes **Thai License Plate OCR**.
 
 My current deep dive: **teaching AI to recognize vehicles in real CCTV footage**, where a new camera angle can change everything.
 
@@ -40,27 +40,27 @@ My current deep dive: **teaching AI to recognize vehicles in real CCTV footage**
 
 ### The hard part starts when the camera changes.
 
-Small crops. Unfamiliar angles. Similar-looking brands. I work on the **model and data side** of Vehicle Vision: developing vehicle-brand and color classification, reviewing labels, testing across cameras, and preparing model packages for the deployment team targeting **NVIDIA Jetson AGX Orin**.
+Small crops. Unfamiliar angles. Similar-looking vehicle brands. I work on the **model and data side** of Vehicle Vision: developing vehicle brand and color classification, reviewing labels, testing across cameras, and preparing model packages for the deployment team targeting **NVIDIA Jetson AGX Orin**. The wider project also includes **Thai License Plate OCR**.
 
 **From a hackathon contribution to real-world deployment in Chonburi.** The work has progressed from MobileNetV3 to MobileNetV4, with human-review tools, duplicate screening, per-camera evaluation, and controlled experiments on difficult vehicle classes.
 
 <table>
 <tr>
-<td width="33%" align="center"><h3>81.29%</h3><strong>Vehicle brand</strong><br /><sub>847 / 1,042 images</sub></td>
-<td width="33%" align="center"><h3>88.29%</h3><strong>Vehicle color</strong><br /><sub>920 / 1,042 images</sub></td>
-<td width="33%" align="center"><h3>20 cameras</h3><strong>Same-image comparison</strong><br /><sub>Human-reviewed reference labels</sub></td>
+<td width="33%" align="center"><h3>88.29%</h3><strong>Vehicle brand</strong><br /><sub>1,042-image · 20-camera evaluation</sub></td>
+<td width="33%" align="center"><h3>92.03%</h3><strong>Vehicle color</strong><br /><sub>1,042-image · 20-camera evaluation</sub></td>
+<td width="33%" align="center"><h3>&gt;90%</h3><strong>Thai License Plate OCR</strong><br /><sub>Official evaluation figure</sub></td>
 </tr>
 </table>
 
-<sub>MobileNetV4 v010A · 12 Oct 2026 evaluation · image-level top-1, all 1,042 available vehicle images, no confidence filtering. Brand accuracy was 48.75% for the evaluated V3 checkpoint on these same images. This is an evaluation result, not a claim of live-system accuracy or Jetson speed.</sub>
+<sub>Official offline evaluation figures for the 1,042-image, 20-camera set: vehicle brand 88.29%, vehicle color 92.03%, and Thai License Plate OCR &gt;90%. These are offline evaluation results, distinct from live-camera field accuracy or Jetson speed. Vehicle brand accuracy was 48.75% for the evaluated V3 checkpoint on these same images. Earlier checkpoint comparisons are documented in the engineering case study.</sub>
 
 **What I bring to the work**
 
 - **Data that can be checked:** AI-assisted labeling with human review, duplicate audits, and explicit train/dev/evaluation boundaries.
-- **Experiments that explain the tradeoffs:** V3/V4 comparisons, frozen-encoder trials, targeted data additions, and reviews of which brands improve or regress.
+- **Experiments that explain the tradeoffs:** V3/V4 comparisons, frozen-encoder trials, targeted data additions, and reviews of which vehicle brands improve or regress.
 - **A practical handoff:** checkpoints, class maps, preprocessing, inference configuration, and evidence for the deployment team.
 
-**Latest · 14 Oct 2026** — Continued model improvements for the deployed Vehicle Vision system, including Formula C. On the reused, AI-labeled development set, brand accuracy is **89.00% (704/791)** and color accuracy is **89.43% (770/861)**. Fresh-data validation remains the next test; Nissan regression is a known tradeoff.
+**Latest · 14 Oct 2026** — Continued model improvements for the deployed Vehicle Vision system, including Formula C. On the reused, AI-labeled development set, vehicle brand accuracy is **89.00% (704/791)** and color accuracy is **89.43% (770/861)**. These development-set scores are separate from the official 1,042-image evaluation figures above. Fresh-data validation remains the next test; Nissan regression is a known tradeoff.
 
 **[Read the engineering case study →](VEHICLE_VISION.md)**
 
@@ -203,7 +203,7 @@ Thai · English (TOEIC 635)
 
 ### Have a real-world AI problem in mind?
 
-I'm interested in conversations about **computer vision, real-time agents, data engineering, and making AI useful in practice**.
+I'm interested in conversations about **Computer Vision**, **Agentic AI**, **Voice AI**, data engineering, and making AI useful in practice.
 
 **[Let's talk ↗](mailto:pakorn.c@ntplc.co.th)** &nbsp; · &nbsp; **[Browse my repositories ↗](https://github.com/pakornc2534?tab=repositories)**
 
